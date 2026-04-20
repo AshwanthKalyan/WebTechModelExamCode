@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script type="text/javascript">
+
+        function imgclick(){
+            window.alert("imgclicked")
+
+            return true
+        }
+
+        function tableclick(){
+            window.alert("table clied!k")
+
+            return true
+        }
+
+        function bodyclick(){
+            window.alert(":bodyclicked!")
+
+            return true
+        }
+
+    </script>
+</head>
+<body onclick="bodyclick()">
+
+    <img src="img.jpg" style="height: 200px; width: 200px;" onclick="imgclick()">
+
+    <table border="1">
+        <tr onclick="tableclick()"><td>Hi</td></tr>
+
+    </table>
+    
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script text = "text/javascript">
+
+        function distance(){
+
+
+            let x1 = parseFloat(document.getElementById("x1").value)
+            let x2 = parseFloat(document.getElementById("x2").value)
+            let y1 = parseFloat(document.getElementById("y1").value)
+            let y2 = parseFloat(document.getElementById("y2").value)
+
+            let d = ((x1-x2)**2 + (y1-y2)**2)**1/2
+
+            document.getElementById("answer").innerHTML+=d
+        }
+        
+
+    </script>
+</head>
+<body>
+    
+    <input type = "text" id = "x1">
+    <input type = "text" id = "x2">
+    <input type = "text" id = "y1">
+    <input type = "text" id = "y2">
+
+    <input type = "submit" onclick="distance()">
+
+    <p id = "answer">Answer :</p>
+</body>
+</html>

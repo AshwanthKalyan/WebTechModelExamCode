@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+    <script type = "text/javascript">
+
+        function lastoccwith(){
+
+            let str = document.getElementById("str").value;
+            let sub = document.getElementById("sub").value;
+
+            let result = str.lastIndexOf(sub);
+
+            window.alert(result)
+
+        }
+
+        function splitwith(){
+
+            let str = document.getElementById("str").value;
+
+            let arr = str.split(" ");
+
+            // let arr2 = arr.join(",");
+
+            // var s = arr2.length()
+
+            // for(let i = 0;i<s;i++){
+            //     window.alert(arr2[i])
+            // }
+
+            window.alert(arr.join(","))
+
+        }
+
+        function splitwithout(){
+
+            let str = document.getElementById("str").value;
+            let currword = "";
+            let allwords = "";
+
+            var s = str.length
+
+            for(var i = 0;i<s;i++){
+
+                if(str[i] === ' '){
+                    allwords+=currword+','
+                    currword = ""
+                }
+                else{
+                    currword+=str[i]
+                }
+            }
+
+            allwords+=currword;
+
+            window.alert(allwords);
+        }
+
+    </script>
+</head>
+<body>
+
+    <input type="text" id = "str">
+    <input type="text" id = "sub">
+
+    <input type = "submit" onclick="splitwithout()">
+    
+</body>
+</html>

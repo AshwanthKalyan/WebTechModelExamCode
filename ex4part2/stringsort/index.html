@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script type="text/javascript">
+
+        function calc(){
+
+            let strings = window.prompt("Enter String seperated by ,")
+    
+            let arr = strings.split(",")
+    
+            arr.sort()
+    
+            let ewords = ""
+    
+            for(var i = 0;i<arr.length;i++){
+                window.alert(arr[i])
+    
+                if(arr[i][0] == 'e' || arr[i][0] == 'E'){
+                    ewords+=arr[i]+" "
+                }
+            }
+            
+
+            window.alert("words with E:"+ewords)
+        }
+
+
+
+
+
+    </script>
+</head>
+<body>
+
+    <input type = "submit" onclick="calc()">
+
+    
+</body>
+</html>

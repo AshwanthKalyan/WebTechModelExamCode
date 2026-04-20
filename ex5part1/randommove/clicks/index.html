@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script>
+function hclick(event){
+
+    if(event.shiftKey && event.ctrlKey){
+        alert("Event: " + event.type + 
+              "\nElement: " + event.target.tagName)
+    }
+
+    else if(event.shiftKey){
+        alert("Event: " + event.type)
+    }
+
+    else if(event.ctrlKey){
+        alert("Element: " + event.target.tagName)
+    }
+
+    else{
+        alert("Page clicked!")
+    }
+}
+</script>
+</head>
+
+<body onclick="hclick(event)">
+
+<h2>Click anywhere on the page</h2>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script type = "text/javascript">
+
+        function calc(){
+            var str = document.getElementById("str").value;
+    
+            var upper = str.toUpperCase()
+            var lower = str.toLowerCase()
+    
+            if(str[0] >= 'Z' || str[0] <= 'A'){
+                window.alert("First letter is caps")
+            }
+    
+            if(str[0] >= 'z' || str[0] <= 'a'){
+                window.alert("First letter is small")
+            }
+    
+            window.alert(upper)
+            window.alert(lower)
+        }
+
+    </script>
+</head>
+<body>
+
+    <input type = "text" id = "str">
+
+    <input type ="submit" onclick="calc()">
+    
+</body>
+</html>

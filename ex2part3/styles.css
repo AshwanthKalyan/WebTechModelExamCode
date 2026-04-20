@@ -1,0 +1,15 @@
+h1{
+    padding: 0.5ems;
+    border-style: groove;
+    margin: 0.6ems;
+}
+
+h2{
+    padding : 0.5ems;
+    border-style: groove;
+    margin: 0.6ems
+}
+.greenMove{
+    color : green;
+    margin-top: 25px;
+}

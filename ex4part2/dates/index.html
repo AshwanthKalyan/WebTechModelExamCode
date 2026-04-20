@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+    <script type = "text/javascript">
+
+        function date(){
+
+            var today = new Date()
+
+            var before = new Date()
+            var after = new Date()
+
+            before.setDate(today.getDate() - 7);
+            after.setDate(today.getDate() + 7);
+            
+            window.alert(today);
+            window.alert(before);
+            window.alert(after);
+
+            document.body.innerHTML = "<p>"+today.getMonth()+"</p>"
+        }
+
+        function age(){
+
+            var day = parseInt(document.getElementById("day").value);
+            var month = parseInt(document.getElementById("month").value);
+            var year = parseInt(document.getElementById("year").value);
+
+            let today = new Date();
+
+            let yr = today.getFullYear() - year
+            let mnth = today.getMonth() - month
+            let d = today.getDate() - day
+
+            if(d<0){
+                mnth--
+                d+=30
+            }
+
+            if(mnth<0){
+                yr--
+                mnth+=12
+            }
+
+            console.log(day,month,year)
+            console.log(d,mnth,yr)
+        }
+    </script>
+</head>
+<body>
+
+    <input type = "text" id = "day">
+    <input type = "text" id = "month">
+    <input type = "text" id = "year">
+
+    <input type = "submit" onclick = "age()">
+
+    
+    
+</body>
+</html>

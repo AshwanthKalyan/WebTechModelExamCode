@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script type = "text/javascript">
+
+        function moveimg(src){
+
+            document.getElementById("secondimg").src = src
+        }
+
+        function clearimg(src){
+            document.getElementById("secondimg").src = ""
+        }
+    </script>
+</head>
+<body>
+
+    <table border="1">
+
+        <tr>
+            <td style="height: 100px; width: 300px;">
+                <img src="img.jpg" id = "img" onclick = "moveimg(this.src)" style="height: 100px; width: 100px;">
+            </td>
+        </tr>
+
+        <tr>
+            <td style="height: 100px; width: 100px;">
+                <img id = "secondimg" onclick = "clearimg(this.src)" style="height: 100px; width: 100px;">
+            </td>
+        </tr>
+
+    </table>
+    
+</body>
+</html>
